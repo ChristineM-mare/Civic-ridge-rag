@@ -358,8 +358,8 @@ def clear_documents():
         return jsonify({"error": f"Failed to clear: {str(e)}"}), 500
 
 if __name__ == "__main__":
-    # docs_path = r"Documents"
+    # docs_path = r"Documentsaa"
     # ingestion_results = rag_system.ingest_directory(docs_path)
     # print("Ingestion results:", ingestion_results)
 
-    app.run(host="0.0.0.0", port=5000, debug=True)
+    app.run(host="0.0.0.0", port=10000, debug=True)
