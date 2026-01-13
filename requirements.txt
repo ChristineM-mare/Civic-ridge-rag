@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pdfplumber
+chromadb
+sentence-transformers
+langchain
+langchain-google-genai
+google-generativeai
+pydantic
+python-multipart
+python-dotenv
